@@ -1,4 +1,4 @@
-# E-commerce-data-analyisis
+# E-commerce-data-analysis
 Entri mini project
 ## Stage 1: Excel Data Pre-processing & Pivot Analysis
 
