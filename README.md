@@ -27,3 +27,33 @@ Entri mini project
    - Created a dedicated Pivot Table worksheet (`Insert > PivotTable`) with clear section headings:
      - **Category-wise Net Sales:** `Category` in **Rows** and `Sum of Net_Sales` in **Values**.
      - **Age Group vs Category Sales:** `Age_Group` in **Rows**, `Category` in **Columns**, and sales/quantity in **Values** to compare purchasing patterns across age groups and categories.
+## Power BI Dashboard Creation
+
+### 1. Canvas & Theme Setup
+- Imported the cleaned dataset (`ecomm data`) into **Power BI Desktop**.
+- Applied a custom dark-themed e-commerce background image to the report canvas.
+- Configured transparent chart backgrounds (`100%` transparency) and light-colored typography so all visuals blend seamlessly with the dark theme.
+- Added the main dashboard title banner: **E-Commerce Analytics & Customer Insights** (`E-Commerce Data 2000–2024`).
+
+### 2. KPI Cards
+Created three summary KPI cards on the left panel:
+- **Total Net Sale:** `8.78M` (`Sum of Net Sales`)
+- **Total Unit Sold:** `44K` (`Sum of Total Unit Sold`)
+- **Avg Order Rating:** `3.42` (`Average of Avg Order Rating`)
+
+### 3. Interactive Slicers
+Added four dropdown slicers below the title banner to dynamically filter the report:
+- **Category**
+- **Age Group**
+- **Promotion**
+- **Gender**
+
+### 4. Data Visualizations
+- **Sales by Age Group & Category (Stacked Column Chart):** Compares net sales across age brackets (`35-44`, `25-34`, `55+`, `45-54`, `18-24`) segmented by product categories (`Beauty`, `Clothing`, `Electronics`, `Home & Garden`, `Sports`) with enabled data labels.
+- **Top Locations by Net Sale (Stacked Bar Chart):** Displays net sales performance across customer locations (`South Africa`, `Japan`, `Spain`, `Russia`, `Germany`, `United States`, etc.) with data labels.
+- **Net Sale for Gender (Donut Chart):** Illustrates total net sales breakdown across customer genders (`Male`, `Female`, and `(Blank)`).
+- **Quantity Sold vs Avg Rating by Category (Line & Stacked Column Chart):** Compares `Total Unit Sold` (columns) against average `Avg Order Rating` (line) across each product category.
+
+### 5. Final Review & Export
+- Verified cross-filtering interactions across all slicers, KPI cards, and charts.
+- Saved the final Power BI report (`dashboard ecommerce.pbix`) and captured screenshots for documentation.
