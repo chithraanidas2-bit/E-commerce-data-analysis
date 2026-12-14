@@ -58,7 +58,4 @@ Added four dropdown slicers below the title banner to dynamically filter the rep
 - Verified cross-filtering interactions across all slicers, KPI cards, and charts.
 - Saved the final Power BI report (`dashboard ecommerce.pbix`) and captured screenshots for documentation.
 ## Dashboard Visual
-
-![Dashboard Visual](paste-your-dashboard-image-link-here)
-
-This visual presents the key metrics, trends, and summary insights from the cleaned dataset.
+![Dashboard Visual](Dash%20board%20visual%20Ecommerce.png)
